@@ -1,7 +1,7 @@
-export { metadata } from "./(marketing)/page";
+export { metadata } from "../components/home-page";
 
 import MarketingLayout from "./(marketing)/layout";
-import MarketingHomePage from "./(marketing)/page";
+import MarketingHomePage from "../components/home-page";
 
 export default function HomePage() {
   return (
