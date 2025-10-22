@@ -1,0 +1,11 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#020617"/>
+  <defs>
+    <linearGradient id="g" x1="24" y1="10" x2="44" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="34" cy="24" r="14" fill="url(#g)"/>
+  <text x="60" y="30" fill="#F8FAFC" font-family="'Sora','Inter',sans-serif" font-size="18" font-weight="600">AuroraAI</text>
+</svg>

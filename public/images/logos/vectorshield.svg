@@ -1,0 +1,6 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#111827"/>
+  <path d="M32 12L44 18V28C44 34.627 37.732 38.667 32 42C26.268 38.667 20 34.627 20 28V18L32 12Z" fill="#0EA5E9"/>
+  <path d="M26 24L30.5 28.5L38 21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="30" fill="#E2E8F0" font-family="'Sora','Inter',sans-serif" font-size="18" font-weight="600">VectorShield</text>
+</svg>

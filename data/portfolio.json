@@ -1,0 +1,107 @@
+[
+  {
+    "id": "scalegrid-product-tour",
+    "title": "ScaleGrid Product Tour",
+    "client": "ScaleGrid",
+    "industry": "AI/ML",
+    "stage": "Growth",
+    "projectType": "Product Demo System",
+    "useCase": ["Product Demo", "GTM"],
+    "resultMetric": "43% lift in qualified demos",
+    "videoUrl": "https://player.vimeo.com/video/932817261",
+    "thumbnail": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Help buyers grasp how AI-driven provisioning accelerates data teams without heavy lift from engineering.",
+      "solution": "Crafted a modular story arc aligned to the buying committee, pairing live product walkthroughs with narrative overlays.",
+      "results": "Reduced sales cycles by 12 days and increased demo-to-trial conversion by 18%."
+    },
+    "featured": true
+  },
+  {
+    "id": "pulsepay-freemium-shift",
+    "title": "PulsePay Freemium Shift",
+    "client": "PulsePay",
+    "industry": "Fintech",
+    "stage": "Series B",
+    "projectType": "Pricing Launch Film",
+    "useCase": ["Marketing", "Explainer"],
+    "resultMetric": "2.1x paid conversion from onboarding",
+    "videoUrl": "https://player.vimeo.com/video/932817262",
+    "thumbnail": "https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Transition PulsePay's freemium users into the revenue suite before a global pricing reset.",
+      "solution": "Developed a SaaS story system with animated feature flyovers and customer proof woven throughout.",
+      "results": "Campaign generated a 41% uplift in upgrade revenue within the first 60 days."
+    },
+    "featured": true
+  },
+  {
+    "id": "nimbushr-onboarding-series",
+    "title": "NimbusHR Onboarding Series",
+    "client": "NimbusHR",
+    "industry": "HR Tech",
+    "stage": "Scale",
+    "projectType": "Onboarding Academy",
+    "useCase": ["Onboarding"],
+    "resultMetric": "35% faster time-to-value",
+    "videoUrl": "https://player.vimeo.com/video/932817263",
+    "thumbnail": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Decrease onboarding friction for HR admins rolling out NimbusHR across distributed teams.",
+      "solution": "Scripted scenario-driven walkthroughs paired with UI close-ups and human-centric animation.",
+      "results": "Support tickets dropped 52% and admin satisfaction jumped to 4.8/5."
+    },
+    "featured": true
+  },
+  {
+    "id": "vectorshield-trust-arc",
+    "title": "VectorShield Trust Arc",
+    "client": "VectorShield",
+    "industry": "Cybersecurity",
+    "stage": "Series C",
+    "projectType": "Investor Keynote",
+    "useCase": ["Fundraising", "Explainer"],
+    "resultMetric": "Closed $48M strategic round",
+    "videoUrl": "https://player.vimeo.com/video/932817264",
+    "thumbnail": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Translate a complex zero-trust platform into an investor story that resonated with the board.",
+      "solution": "Designed a keynote system featuring data visualizations, founder narrative, and real customer stakes.",
+      "results": "Secured the lead investor and set the tone for post-announcement demand generation."
+    }
+  },
+  {
+    "id": "auroraai-adoption-loop",
+    "title": "AuroraAI Adoption Loop",
+    "client": "AuroraAI",
+    "industry": "Healthtech",
+    "stage": "Series A",
+    "projectType": "Lifecycle Video System",
+    "useCase": ["Marketing", "Onboarding"],
+    "resultMetric": "4x increase in activated seats",
+    "videoUrl": "https://player.vimeo.com/video/932817265",
+    "thumbnail": "https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Drive adoption of AuroraAI's workflow automation inside enterprise teams.",
+      "solution": "Built a results-first story mixing live product, motion bursts, and customer clips to shorten the aha moment.",
+      "results": "Activation soared and paid expansion velocity rowed by 63%."
+    }
+  },
+  {
+    "id": "ledgerloop-story",
+    "title": "LedgerLoop Story",
+    "client": "LedgerLoop",
+    "industry": "Fintech",
+    "stage": "Growth",
+    "projectType": "Customer Proof Series",
+    "useCase": ["Explainer", "Marketing"],
+    "resultMetric": "58% drop in churn",
+    "videoUrl": "https://player.vimeo.com/video/932817266",
+    "thumbnail": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=1200&q=80",
+    "description": {
+      "challenge": "Explain how LedgerLoop automates revenue recognition for finance leaders without overwhelming detail.",
+      "solution": "Combined narrative scripting with product overlays and CFO soundbites for full-funnel reuse.",
+      "results": "Churn dropped 58% and expansion ARR doubled quarter-over-quarter."
+    }
+  }
+]

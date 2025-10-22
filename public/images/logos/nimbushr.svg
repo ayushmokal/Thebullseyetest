@@ -1,0 +1,16 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#0F172A"/>
+  <g filter="url(#a)">
+    <circle cx="36" cy="24" r="14" fill="#6366F1"/>
+  </g>
+  <path d="M32 24C32 21.239 34.239 19 37 19C39.761 19 42 21.239 42 24H32Z" fill="white"/>
+  <path d="M24 24C24 18.477 28.477 14 34 14C39.523 14 44 18.477 44 24H24Z" fill="#C7D2FE" fill-opacity="0.8"/>
+  <text x="60" y="30" fill="#E2E8F0" font-family="'Sora','Inter',sans-serif" font-size="18" font-weight="600">NimbusHR</text>
+  <defs>
+    <filter id="a" x="18" y="8" width="36" height="36" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How quickly can you kick off a new SaaS video project?",
+    "answer": "Discovery begins within 3 business days. From there we align on strategy, story, and production milestones so marketing and product teams stay on track.",
+    "page": "home"
+  },
+  {
+    "question": "What kind of metrics can we expect from a Bullseye engagement?",
+    "answer": "Clients typically see 30-60% lifts in demo requests and 2-3x increases in paid campaign efficiency when videos are deployed across GTM and lifecycle funnels.",
+    "page": "home"
+  },
+  {
+    "question": "Do you work with in-house creative or agency partners?",
+    "answer": "Yes. We plug into existing teams as an extension, sharing strategy, scripts, and ready-to-ship assets that match brand systems and tooling.",
+    "page": "global"
+  },
+  {
+    "question": "What does pricing include?",
+    "answer": "Every package covers strategy, scriptwriting, storyboarding, talent coordination, animation or live action, voiceover, music licensing, and two rounds of revisions.",
+    "page": "pricing"
+  },
+  {
+    "question": "Can we create multiple deliverables from one shoot?",
+    "answer": "Absolutely. We plan modular shoots so you can spin out product cutdowns, paid ads, onboarding clips, and customer stories without rework.",
+    "page": "global"
+  },
+  {
+    "question": "Do you offer rush timelines?",
+    "answer": "Yes. For launches that need to ship fast, we have an accelerated track with dedicated producers and motion teams. Talk to us about availability.",
+    "page": "pricing"
+  },
+  {
+    "question": "How do you handle feedback and approvals?",
+    "answer": "Feedback happens inside our collaborative review hub with timestamped comments, live working sessions, and clear owners for each milestone.",
+    "page": "home"
+  },
+  {
+    "question": "How do you measure success once the video goes live?",
+    "answer": "We align on the conversion target upfront, tag assets for analytics, and run a 30-day performance sync to optimize distribution and sequencing.",
+    "page": "home"
+  },
+  {
+    "question": "Can we bring you in for strategy only?",
+    "answer": "We offer strategy sprints when teams need positioning, messaging hierarchy, and shot lists to guide internal or partner production.",
+    "page": "global"
+  },
+  {
+    "question": "Do you support ongoing content beyond a single project?",
+    "answer": "Yes. Many teams roll into a quarterly roadmap covering launches, customer stories, and lifecycle refreshers with prioritized pricing.",
+    "page": "global"
+  }
+]

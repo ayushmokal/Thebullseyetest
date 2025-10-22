@@ -1,0 +1,5 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="159" height="47" rx="11.5" fill="#0B1120"/>
+  <path d="M20 28L25 20L28.5 24L33 16L36 28H140" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="31" fill="#F8FAFC" font-family="'Sora','Inter',sans-serif" font-size="18" font-weight="600">PulsePay</text>
+</svg>

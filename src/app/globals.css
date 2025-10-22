@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 225 40% 99%;
+  --foreground: 224 47% 11%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 222 10% 45%;
+  --accent: 223 100% 96%;
+  --accent-foreground: 224 47% 11%;
+  --border: 220 16% 90%;
+  --input: 220 16% 90%;
+  --ring: 354 90% 53%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 224 47% 6%;
+  --foreground: 210 40% 98%;
+  --muted: 224 17% 12%;
+  --muted-foreground: 215 15% 65%;
+  --accent: 215 28% 20%;
+  --accent-foreground: 210 40% 98%;
+  --border: 217 19% 27%;
+  --input: 217 19% 27%;
+  --ring: 354 90% 63%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-light text-slate-900 font-sans antialiased;
+}
+
+body.dark {
+  @apply bg-dark text-white;
+}
+
+::selection {
+  @apply bg-brand text-white;
+}
+
+.heading-gradient {
+  background: linear-gradient(180deg, #16161d 0%, #4c4c5f 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-slate-900 tracking-tight dark:text-white;
+  }
+
+  p {
+    @apply text-slate-600 dark:text-slate-300;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

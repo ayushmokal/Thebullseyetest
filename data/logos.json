@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ScaleGrid",
+    "url": "/images/logos/scalegrid.svg",
+    "href": "https://scalegrid.io"
+  },
+  {
+    "name": "PulsePay",
+    "url": "/images/logos/pulsepay.svg",
+    "href": "https://pulsepay.io"
+  },
+  {
+    "name": "NimbusHR",
+    "url": "/images/logos/nimbushr.svg",
+    "href": "https://nimbushr.com"
+  },
+  {
+    "name": "VectorShield",
+    "url": "/images/logos/vectorshield.svg",
+    "href": "https://vectorshield.ai"
+  },
+  {
+    "name": "AuroraAI",
+    "url": "/images/logos/auroraai.svg",
+    "href": "https://auroraai.cloud"
+  },
+  {
+    "name": "LedgerLoop",
+    "url": "/images/logos/ledgerloop.svg",
+    "href": "https://ledgerloop.finance"
+  }
+]

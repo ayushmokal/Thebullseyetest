@@ -1,0 +1,72 @@
+[
+  {
+    "name": "GTM Campaign",
+    "tagline": "Campaign-ready assets for demand teams",
+    "useCase": "Marketing",
+    "fromPrice": "$1,800",
+    "bullets": [
+      "Message mapping workshop",
+      "Hero + cutdown variations",
+      "Paid + organic optimization",
+      "Distribution playbook"
+    ],
+    "ctaLabel": "Start This Project",
+    "ctaHref": "<CALENDLY_URL>"
+  },
+  {
+    "name": "Product Launch",
+    "tagline": "Showcase product value for market moments",
+    "useCase": "GTM",
+    "fromPrice": "$3,500",
+    "bullets": [
+      "Launch narrative + scripting",
+      "Storyboard + design system",
+      "Motion & live-action production",
+      "Localization-ready files"
+    ],
+    "ctaLabel": "Start This Project",
+    "ctaHref": "<CALENDLY_URL>"
+  },
+  {
+    "name": "Customer Story",
+    "tagline": "Proof that moves prospects to pipeline",
+    "useCase": "Onboarding",
+    "fromPrice": "$2,500",
+    "bullets": [
+      "Interview + field production",
+      "B-roll + product overlays",
+      "Case study cutdown set",
+      "Activation kits for sales"
+    ],
+    "ctaLabel": "Start This Project",
+    "ctaHref": "<CALENDLY_URL>"
+  },
+  {
+    "name": "Investor/Keynote",
+    "tagline": "Narratives that win the room",
+    "useCase": "Fundraising",
+    "fromPrice": "$7,000",
+    "bullets": [
+      "Executive story coaching",
+      "Motion graphics + data viz",
+      "Multi-format delivery",
+      "On-site capture"
+    ],
+    "ctaLabel": "Start This Project",
+    "ctaHref": "<CALENDLY_URL>"
+  },
+  {
+    "name": "Brand Refresh",
+    "tagline": "Reintroduce your platform with clarity",
+    "useCase": "Explainer",
+    "fromPrice": "$5,000",
+    "bullets": [
+      "Identity + motion guidelines",
+      "Voice + messaging refresh",
+      "Signature hero asset",
+      "Social and lifecycle toolkit"
+    ],
+    "ctaLabel": "Start This Project",
+    "ctaHref": "<CALENDLY_URL>"
+  }
+]

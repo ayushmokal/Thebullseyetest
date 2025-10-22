@@ -1,0 +1,7 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#111827"/>
+  <rect x="18" y="14" width="12" height="20" rx="6" fill="#FACC15"/>
+  <rect x="34" y="14" width="12" height="20" rx="6" fill="#FACC15" opacity="0.55"/>
+  <rect x="50" y="14" width="12" height="20" rx="6" fill="#FACC15" opacity="0.25"/>
+  <text x="72" y="30" fill="#F8FAFC" font-family="'Sora','Inter',sans-serif" font-size="18" font-weight="600">LedgerLoop</text>
+</svg>
